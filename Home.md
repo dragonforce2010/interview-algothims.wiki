@@ -2,11 +2,11 @@ Welcome to the interview-algothims wiki!
 
 # FLAG面试Offer之路中阶[videos](https://www.youtube.com/watch?v=B4bwFuHpZ4s&list=PL5Eeqoo6exqUghcOgA4sBRRDg-cObFBQW)
 ## 第0章：basic coding
-permutation index
-permutation index ii
-sort integers ii
-next permutation
-next permutation ii 
+- permutation index
+- permutation index ii
+- sort integers ii
+- next permutation
+- next permutation ii 
 
 ## 第一章： strString & coding style
 implement strstr
